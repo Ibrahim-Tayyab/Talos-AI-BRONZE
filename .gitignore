@@ -1,0 +1,67 @@
+# AI Employee Vault - Git Ignore
+
+# Sensitive Files (NEVER COMMIT)
+.env
+*.env
+credentials.json
+token.json
+.credentials/
+secrets/
+
+# API Keys & Tokens
+*_api_key.txt
+*_token.txt
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.uv/
+
+# Logs
+Logs/*.json
+Logs/*.txt
+*.log
+
+# Obsidian
+.obsidian/
+.trash/
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary Files
+*.tmp
+*.temp
+~$*
+
+# Personal Data (Keep Private)
+Inbox/*
+Needs_Action/*
+Done/*
+Pending_Approval/*
+Approved/*
+
+# Keep folder structure
+!Inbox/.gitkeep
+!Needs_Action/.gitkeep
+!Done/.gitkeep
+!Pending_Approval/.gitkeep
+!Approved/.gitkeep
+!Plans/.gitkeep
+!Logs/.gitkeep

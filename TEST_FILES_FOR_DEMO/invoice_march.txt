@@ -1,0 +1,13 @@
+INVOICE #2026-03-045
+
+Date: March 1, 2026
+Vendor: Office Supplies Co.
+Amount: $85.00
+
+Items:
+- Printer paper (5 reams) - $25
+- Pens (box of 50) - $15
+- Folders (pack of 100) - $45
+
+Total: $85.00
+Payment terms: Net 30

@@ -1,0 +1,17 @@
+[project]
+name = "ai-employee-scripts"
+version = "0.1.0"
+description = "Personal AI Employee - Watcher Scripts"
+requires-python = ">=3.13"
+dependencies = [
+    "google-auth-oauthlib>=1.2.0",
+    "google-auth-httplib2>=0.2.0",
+    "google-api-python-client>=2.110.0",
+    "watchdog>=3.0.0",
+    "python-dotenv>=1.0.0",
+    "rich>=13.7.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
